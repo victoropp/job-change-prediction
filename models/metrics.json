@@ -1,0 +1,66 @@
+{
+  "best_model": "lightgbm",
+  "optimal_threshold": 0.4,
+  "metrics": {
+    "log_reg": {
+      "accuracy": 0.7332985386221295,
+      "precision": 0.47505584512285925,
+      "recall": 0.6680628272251309,
+      "f1": 0.5552654482158399,
+      "roc_auc": 0.771157783249349,
+      "business_cost": 0.5975991649269311,
+      "optimal_threshold": 0.38,
+      "optimal_cost": 0.5469728601252609
+    },
+    "random_forest": {
+      "accuracy": 0.7580897703549061,
+      "precision": 0.5113452188006483,
+      "recall": 0.6607329842931937,
+      "f1": 0.5765189584285062,
+      "roc_auc": 0.7797542160518428,
+      "business_cost": 0.5801148225469729,
+      "optimal_threshold": 0.41000000000000003,
+      "optimal_cost": 0.5143528183716075
+    },
+    "gradient_boosting": {
+      "accuracy": 0.7513048016701461,
+      "precision": 0.5714285714285714,
+      "recall": 0.008376963350785341,
+      "f1": 0.016511867905056758,
+      "roc_auc": 0.7741757611822961,
+      "business_cost": 1.2372129436325678,
+      "optimal_threshold": 0.2,
+      "optimal_cost": 0.5443632567849687
+    },
+    "xgboost": {
+      "accuracy": 0.7813152400835073,
+      "precision": 0.5973377703826955,
+      "recall": 0.37591623036649213,
+      "f1": 0.461439588688946,
+      "roc_auc": 0.788854737064314,
+      "business_cost": 0.8408141962421712,
+      "optimal_threshold": 0.19,
+      "optimal_cost": 0.49947807933194155
+    },
+    "lightgbm": {
+      "accuracy": 0.7296450939457203,
+      "precision": 0.47398843930635837,
+      "recall": 0.7727748691099476,
+      "f1": 0.5875796178343949,
+      "roc_auc": 0.7965061409590779,
+      "business_cost": 0.4968684759916493,
+      "optimal_threshold": 0.4,
+      "optimal_cost": 0.48329853862212946
+    },
+    "catboost": {
+      "accuracy": 0.7471294363256785,
+      "precision": 0.4946969696969697,
+      "recall": 0.6837696335078534,
+      "f1": 0.5740659340659341,
+      "roc_auc": 0.7841881905053074,
+      "business_cost": 0.5681106471816284,
+      "optimal_threshold": 0.4,
+      "optimal_cost": 0.5133089770354906
+    }
+  }
+}

@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.claude/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Data (keep structure, ignore processed files)
+data/processed/*.csv
+!data/processed/.gitkeep
+
+# Models (optional - keep if you want to share trained models)
+# Uncomment to ignore large model files
+# models/*.joblib
+# models/*.pkl
+
+# Reports (optional - keep if you want to share visualizations)
+# Uncomment to ignore generated reports
+# reports/*.png
+# reports/*.jpg
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/runtime.txt
+
+# Environment variables
+.env
+.env.local
+
+# Batch files (Windows)
+*.bat
+
+# Temporary files
+*.tmp
+nul
+=*
+
+# System
+Thumbs.db

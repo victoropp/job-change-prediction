@@ -1,0 +1,6 @@
+{
+  "threshold": 0.4,
+  "best_model": "lightgbm",
+  "fn_cost": 5.0,
+  "fp_cost": 1.0
+}
